@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "acidglow.cauldron_pipes.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [],
+  "mixins": [
+    "AbstractCauldronBlockMixin",
+    "BlockCapabilityInvalidationMixin",
+    "CauldronBlockMixin",
+    "CauldronInteractionDispatcherMixin",
+    "DispenserBlockMixin",
+    "LayeredCauldronBlockMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
